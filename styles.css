@@ -1,0 +1,323 @@
+/* ===============================
+   Bloom Valley Nursery - styles.css
+   =============================== */
+
+:root {
+  --green-dark: #2e5d3b;
+  --green-mid: #4f8a5b;
+  --green-light: #86b98f;
+  --earth-light: #f4f1ea;
+  --earth-mid: #e9e3d7;
+  --text-dark: #1f2a1f;
+  --white: #ffffff;
+  --danger: #b42318;
+  --shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text-dark);
+  background: var(--earth-light);
+  line-height: 1.55;
+}
+
+/* Header / Nav */
+header {
+  background: var(--green-dark);
+  color: var(--white);
+  padding: 16px 24px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+  letter-spacing: 0.3px;
+}
+
+.logo {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--green-light);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--green-dark);
+  font-weight: bold;
+}
+
+nav {
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+nav a {
+  color: var(--white);
+  text-decoration: none;
+  padding: 8px 10px;
+  border-radius: 8px;
+  transition: background 0.2s ease;
+}
+
+nav a:hover,
+nav a:focus {
+  background: rgba(255, 255, 255, 0.18);
+  outline: none;
+}
+
+.active-link {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* Main layout */
+main {
+  max-width: 1100px;
+  margin: 22px auto;
+  padding: 0 16px 30px;
+}
+
+.section-card {
+  background: var(--white);
+  border: 1px solid #e5e5e5;
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: var(--shadow);
+  margin-bottom: 20px;
+}
+
+h1, h2, h3 {
+  color: #213d2a;
+  margin-top: 0;
+}
+
+.hero {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: 1.2fr 1fr;
+  align-items: center;
+}
+
+.hero-image {
+  min-height: 220px;
+  border-radius: 12px;
+  background: linear-gradient(130deg, #9ccfa7, #5d9c69);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.btn {
+  background: var(--green-mid);
+  color: var(--white);
+  border: none;
+  border-radius: 10px;
+  padding: 10px 14px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn:hover,
+.btn:focus {
+  background: #41754c;
+}
+
+.btn-secondary {
+  background: #6f7f74;
+}
+
+.btn-danger {
+  background: var(--danger);
+}
+
+/* Gallery cards */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.product-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.product-image {
+  height: 130px;
+  background: linear-gradient(135deg, #badbbf, #79b285);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #17331f;
+  font-weight: bold;
+}
+
+.product-body {
+  padding: 12px;
+}
+
+.price {
+  font-weight: bold;
+  margin: 8px 0 10px;
+}
+
+/* Forms */
+.form-group {
+  margin-bottom: 14px;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  border: 1px solid #c8c8c8;
+  border-radius: 10px;
+  padding: 10px;
+  font: inherit;
+  background: #fff;
+}
+
+textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.error {
+  color: var(--danger);
+  font-size: 0.9rem;
+  margin-top: 5px;
+}
+
+/* Footer */
+footer {
+  background: var(--green-dark);
+  color: var(--white);
+  padding: 20px 24px 24px;
+}
+
+.footer-wrap {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.subscribe-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+  max-width: 420px;
+}
+
+small {
+  opacity: 0.9;
+}
+
+/* Cart modal */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  z-index: 50;
+}
+
+.modal {
+  width: min(650px, 100%);
+  background: #fff;
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: var(--shadow);
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cart-list {
+  margin: 10px 0;
+  padding-left: 18px;
+}
+
+.cart-total {
+  font-weight: 700;
+  margin-top: 12px;
+}
+
+.modal-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+/* Utility */
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.notice {
+  background: #ecf7ef;
+  border: 1px solid #bfe3c8;
+  border-radius: 10px;
+  padding: 10px;
+  margin-top: 8px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .products-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .two-col {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 620px) {
+  .products-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .subscribe-row {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bloom Valley Nursery | About Us</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo" aria-hidden="true">🌿</div>
+      <span>Bloom Valley Nursery</span>
+    </div>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="gallery.html">Gallery</a>
+      <a class="active-link" href="about.html">About Us</a>
+      <a href="custom.html">Custom Page</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section-card">
+      <h1>About Bloom Valley Nursery</h1>
+      <p>
+        Bloom Valley Nursery has served local families and gardeners with healthy plants,
+        expert advice, and personalized service. Our mission is to make every space greener.
+      </p>
+    </section>
+
+    <section class="section-card">
+      <h2>Contact Us / Custom Request</h2>
+      <form id="contactForm" novalidate>
+        <div class="two-col">
+          <div class="form-group">
+            <label for="name">Name *</label>
+            <input id="name" type="text" />
+          </div>
+          <div class="form-group">
+            <label for="email">Email *</label>
+            <input id="email" type="email" />
+          </div>
+        </div>
+
+        <div class="two-col">
+          <div class="form-group">
+            <label for="phone">Phone</label>
+            <input id="phone" type="tel" />
+          </div>
+          <div class="form-group">
+            <label for="requestType">Request Type *</label>
+            <select id="requestType">
+              <option value="">Select one</option>
+              <option value="custom-order">Custom Order</option>
+              <option value="landscape-help">Landscape Help</option>
+              <option value="plant-care">Plant Care Question</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message *</label>
+          <textarea id="message" placeholder="Tell us what you need..."></textarea>
+        </div>
+
+        <button class="btn" type="submit">Submit Request</button>
+        <p id="contactMsg" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-wrap">
+      <h3>Subscribe for seasonal updates</h3>
+      <div class="subscribe-row">
+        <input id="subscribeEmail" type="email" placeholder="Enter your email" aria-label="Email for subscription" />
+        <button id="subscribeBtn" class="btn">Subscribe</button>
+      </div>
+      <p id="subscribeMsg" aria-live="polite"></p>
+      <small>© 2026 Bloom Valley Nursery</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

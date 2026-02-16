@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bloom Valley Nursery | Gallery</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo" aria-hidden="true">🌿</div>
+      <span>Bloom Valley Nursery</span>
+    </div>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a class="active-link" href="gallery.html">Gallery</a>
+      <a href="about.html">About Us</a>
+      <a href="custom.html">Custom Page</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section-card">
+      <h1>Plant Gallery</h1>
+      <p>Add items to cart and click View Cart to review, clear, or process your order.</p>
+      <button id="viewCartBtn" class="btn">View Cart</button>
+    </section>
+
+    <section class="products-grid">
+      <article class="product-card">
+        <div class="product-image">Fern</div>
+        <div class="product-body">
+          <h3>Boston Fern</h3>
+          <p class="price">$14.99</p>
+          <button class="btn add-to-cart" data-name="Boston Fern" data-price="14.99">Add to Cart</button>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-image">Succulent</div>
+        <div class="product-body">
+          <h3>Desert Succulent</h3>
+          <p class="price">$9.99</p>
+          <button class="btn add-to-cart" data-name="Desert Succulent" data-price="9.99">Add to Cart</button>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-image">Rose</div>
+        <div class="product-body">
+          <h3>Mini Rose Bush</h3>
+          <p class="price">$19.99</p>
+          <button class="btn add-to-cart" data-name="Mini Rose Bush" data-price="19.99">Add to Cart</button>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-image">Lavender</div>
+        <div class="product-body">
+          <h3>Lavender Pot</h3>
+          <p class="price">$12.49</p>
+          <button class="btn add-to-cart" data-name="Lavender Pot" data-price="12.49">Add to Cart</button>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-image">Aloe</div>
+        <div class="product-body">
+          <h3>Aloe Vera</h3>
+          <p class="price">$11.49</p>
+          <button class="btn add-to-cart" data-name="Aloe Vera" data-price="11.49">Add to Cart</button>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-image">Snake Plant</div>
+        <div class="product-body">
+          <h3>Snake Plant</h3>
+          <p class="price">$17.99</p>
+          <button class="btn add-to-cart" data-name="Snake Plant" data-price="17.99">Add to Cart</button>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-wrap">
+      <h3>Subscribe for seasonal updates</h3>
+      <div class="subscribe-row">
+        <input id="subscribeEmail" type="email" placeholder="Enter your email" aria-label="Email for subscription" />
+        <button id="subscribeBtn" class="btn">Subscribe</button>
+      </div>
+      <p id="subscribeMsg" aria-live="polite"></p>
+      <small>© 2026 Bloom Valley Nursery</small>
+    </div>
+  </footer>
+
+  <!-- Cart Modal -->
+  <div class="modal-backdrop" id="cartModalBackdrop" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-label="Shopping cart">
+      <div class="modal-header">
+        <h2>Your Cart</h2>
+        <button id="closeCartBtn" class="btn btn-secondary">Close</button>
+      </div>
+      <ul id="cartList" class="cart-list"></ul>
+      <p id="cartTotal" class="cart-total"></p>
+      <div class="modal-actions">
+        <button id="clearCartBtn" class="btn btn-danger">Clear Cart</button>
+        <button id="processOrderBtn" class="btn">Process Order</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
